@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# MediaPipe models (large binary files — download at setup)
+*.task
+
+# Face recognition data (personal)
+known_faces/
+
+# OpenCV cascade (downloaded at setup)
+*.xml
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
